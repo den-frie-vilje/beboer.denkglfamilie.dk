@@ -15,6 +15,7 @@ calendar 1.9.9
 cfiles 0.19.4
 custom_pages 1.13.8
 dark-mode 2.3.0
+euro-office 1.0.2
 gallery 1.9.1
 homepage
 jitsi-meet 1.2.4
