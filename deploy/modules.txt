@@ -10,7 +10,7 @@
 # removed here too.
 auto-follow 1.1.0
 birthday 1.2.1
-breakingnews 1.1.3
+breakingnews 1.1.4
 calendar 1.9.9
 cfiles 0.19.4
 custom_pages 1.13.8
