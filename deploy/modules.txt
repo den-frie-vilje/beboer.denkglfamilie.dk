@@ -12,8 +12,8 @@ auto-follow 1.1.0
 birthday 1.2.1
 breakingnews 1.1.4
 calendar 1.9.10
-cfiles 0.19.4
-custom_pages 1.13.9
+cfiles 0.19.6
+custom_pages 1.13.10
 dark-mode 2.3.0
 euro-office 1.0.3
 gallery 1.9.1
